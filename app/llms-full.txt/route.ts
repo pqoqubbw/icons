@@ -60,7 +60,6 @@ export function Demo() {
 - Skill: ${SITE.URL}/skill.md
 - Per-icon page: \`/icons/<name>\` — for example ${SITE.URL}/icons/activity
 - Per-icon markdown: \`/icons/<name>.md\` — for example ${SITE.URL}/icons/activity.md
-- MCP server (Streamable HTTP): \`/mcp\` — tools: search_icons, list_icons, get_icon
 
 # Ports
 

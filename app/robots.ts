@@ -12,7 +12,6 @@ export default function robots(): MetadataRoute.Robots {
         "/llms-full.txt",
         "/skill.md",
         "/icons/llms.txt",
-        "/mcp",
       ],
     },
     sitemap: `${SITE.URL}/sitemap.xml`,

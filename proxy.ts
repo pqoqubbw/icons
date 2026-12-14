@@ -4,14 +4,7 @@ const TRAILING_SLASH = /\/$/;
 const MD_SUFFIX = /\.md$/;
 const FILE_EXTENSION = /\.[a-z0-9]+$/i;
 
-const PASSTHROUGH_PREFIXES = [
-  "/_next",
-  "/api",
-  "/r/",
-  "/md",
-  "/assets",
-  "/mcp",
-];
+const PASSTHROUGH_PREFIXES = ["/_next", "/api", "/r/", "/md", "/assets"];
 const PASSTHROUGH_PATHS = new Set([
   "/llms.txt",
   "/llms-full.txt",
@@ -54,6 +47,6 @@ export function proxy(req: NextRequest) {
   return NextResponse.rewrite(new URL(`${target}${search}`, req.url));
 }
 
-export const proxyConfig = {
-  matcher: ["/((?!_next/).*)"],
+export const config = {
+  matcher: ["/((?!_next/|r/|assets/).*)"],
 };

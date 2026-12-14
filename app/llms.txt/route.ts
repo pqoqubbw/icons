@@ -54,10 +54,6 @@ Featured icons:
 
 ${featured}
 
-## MCP
-
-A Model Context Protocol endpoint is available at \`/mcp\` (Streamable HTTP) and exposes \`search_icons\`, \`list_icons\`, and \`get_icon\` tools. Configure your MCP-compatible client to connect there directly. See [skill.md](${SITE.URL}/skill.md) for usage notes.
-
 ## Installation
 
 Install a single icon via the shadcn CLI. The example below installs \`activity\`; swap it for any icon name in kebab-case (e.g. \`arrow-right\`):
