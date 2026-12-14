@@ -16,7 +16,7 @@ const markdownResponse = (body: string) =>
     },
   });
 
-const LLMS_DIRECTIVE = `> For the complete documentation index, see [llms.txt](${SITE.URL}/llms.txt). Per-icon markdown is at \`/icons/<name>.md\` — for example ${SITE.URL}/icons/activity.md. An MCP server is available at \`/mcp\`.`;
+const LLMS_DIRECTIVE = `> For the complete documentation index, see [llms.txt](${SITE.URL}/llms.txt). Per-icon markdown is at \`/icons/<name>.md\` — for example ${SITE.URL}/icons/activity.md.`;
 
 const renderHome = async () => {
   "use cache";
@@ -86,10 +86,6 @@ Each icon is a React component that animates on hover. All standard SVG props ar
 - Agent skill: ${SITE.URL}/skill.md
 - Nested icons index: ${SITE.URL}/icons/llms.txt
 - Per-icon markdown: \`/icons/<name>.md\` — for example ${SITE.URL}/icons/activity.md
-
-## MCP
-
-A Model Context Protocol server is available at \`/mcp\` (Streamable HTTP). Tools: \`search_icons\`, \`list_icons\`, \`get_icon\`. Connect any MCP-compatible client (Cursor, Claude Desktop, etc.) directly to that path.
 
 ## Ports
 

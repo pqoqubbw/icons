@@ -14,7 +14,7 @@ description: Install and use animated React icons from ${SITE.URL}
 
 # ${SITE.NAME} skill
 
-> For the complete documentation index, see [llms.txt](${SITE.URL}/llms.txt). Per-icon markdown is at \`/icons/<name>.md\` — for example ${SITE.URL}/icons/activity.md. An MCP server is available at \`/mcp\`.
+> For the complete documentation index, see [llms.txt](${SITE.URL}/llms.txt). Per-icon markdown is at \`/icons/<name>.md\` — for example ${SITE.URL}/icons/activity.md.
 
 Use this skill when a user asks to add an animated icon to a React or Next.js project, or when they reference ${SITE.NAME}.
 
@@ -54,10 +54,6 @@ The component name is the PascalCase form of the icon's kebab-case name. Compone
 - Requires \`motion\` (added automatically by the shadcn CLI when installing the first icon).
 - Tailwind CSS is recommended for sizing/coloring but not required.
 - MIT licensed (${LINK.LICENSE}) — free for personal and commercial use.
-
-## MCP tools (optional)
-
-An MCP server is available at \`/mcp\` (Streamable HTTP). Tools: \`search_icons\` (fuzzy lookup by name/keyword), \`list_icons\` (paginated list), \`get_icon\` (install command + usage snippet for one icon). Use these when you have an MCP-compatible host instead of fetching markdown.
 
 ## Common pitfalls
 

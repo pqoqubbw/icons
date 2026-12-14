@@ -28,7 +28,6 @@ const trackServer = (name: string, properties?: TrackProperties) => {
 const SERVER_EVENT = {
   MARKDOWN_VIEW: "markdown-view",
   LLMS_VIEW: "llms-view",
-  MCP_TOOL_CALL: "mcp-tool-call",
 } as const;
 
 export { SERVER_EVENT, trackServer };
